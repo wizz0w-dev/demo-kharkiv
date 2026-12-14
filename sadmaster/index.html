@@ -103,6 +103,9 @@ section{padding:88px 0}
 .card.img::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.05) 10%,rgba(0,0,0,.9) 85%)}
 .card.img{color:#fff;border-color:transparent}
 .card.img p{color:rgba(255,255,255,.8)}
+.card .price{align-self:flex-start;padding:5px 12px;border-radius:99px;background:var(--a);color:var(--ai)!important;font-size:15px}
+.card.solid .price{background:var(--ai);color:var(--a)!important}
+.card.img a,.card.img .n{color:#fff}
 .card:hover img{transform:scale(1.06)}
 .card .n{position:absolute;top:22px;left:26px;font-family:var(--l);font-weight:800;font-size:13px;color:var(--a);border:1px solid currentColor;border-radius:99px;padding:4px 12px}
 .card h3{font-size:clamp(24px,2.6vw,30px);font-weight:800}
@@ -255,7 +258,8 @@ footer{padding:36px 0 110px;color:var(--m);font-size:13px;text-align:center;bord
   /* услуги: листаем пальцем */
   .svc{display:grid;grid-auto-flow:column;grid-auto-columns:84%;grid-template-columns:none;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px 6px;scroll-padding:0 20px;scrollbar-width:none}
   .svc::-webkit-scrollbar{display:none}
-  .card{scroll-snap-align:start;min-height:300px!important;padding:22px}
+  .card{scroll-snap-align:start;min-height:300px!important;padding:64px 22px 22px}
+  .card.img::before{background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.88) 55%)}
   .swipe{display:flex;align-items:center;gap:8px;color:var(--m);font-size:13px;margin-top:12px}
   .swipe svg{width:16px;height:16px;color:var(--a)}
   /* «за что хвалят»: компактно, иконка слева */

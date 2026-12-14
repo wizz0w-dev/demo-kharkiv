@@ -103,6 +103,9 @@ section{padding:88px 0}
 .card.img::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.05) 10%,rgba(0,0,0,.9) 85%)}
 .card.img{color:#fff;border-color:transparent}
 .card.img p{color:rgba(255,255,255,.8)}
+.card .price{align-self:flex-start;padding:5px 12px;border-radius:99px;background:var(--a);color:var(--ai)!important;font-size:15px}
+.card.solid .price{background:var(--ai);color:var(--a)!important}
+.card.img a,.card.img .n{color:#fff}
 .card:hover img{transform:scale(1.06)}
 .card .n{position:absolute;top:22px;left:26px;font-family:var(--l);font-weight:800;font-size:13px;color:var(--a);border:1px solid currentColor;border-radius:99px;padding:4px 12px}
 .card h3{font-size:clamp(24px,2.6vw,30px);font-weight:800}
@@ -255,7 +258,8 @@ footer{padding:36px 0 110px;color:var(--m);font-size:13px;text-align:center;bord
   /* услуги: листаем пальцем */
   .svc{display:grid;grid-auto-flow:column;grid-auto-columns:84%;grid-template-columns:none;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px 6px;scroll-padding:0 20px;scrollbar-width:none}
   .svc::-webkit-scrollbar{display:none}
-  .card{scroll-snap-align:start;min-height:300px!important;padding:22px}
+  .card{scroll-snap-align:start;min-height:300px!important;padding:64px 22px 22px}
+  .card.img::before{background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.88) 55%)}
   .swipe{display:flex;align-items:center;gap:8px;color:var(--m);font-size:13px;margin-top:12px}
   .swipe svg{width:16px;height:16px;color:var(--a)}
   /* «за что хвалят»: компактно, иконка слева */
@@ -344,7 +348,7 @@ footer{padding:36px 0 110px;color:var(--m);font-size:13px;text-align:center;bord
   </div>
   <div class="collage rv"><div class="ph a1"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7hDwgvL7DpjOeunIqgVGqWIBjdVlp7O2BqNVS7KToiJ7ug0vR4VuvCPjHXvfgvP2IKCcXpsBuGnzSM8a9zqJFVnHqFsEtXDX6hYzq1y949ph1gd-C5Ip5RTzRt0hLIwpc0e5NXuyWjB6R-=w1000-h1100-k-no" alt="EM_baker"></div><div class="ph a2"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb68cUpFID-WXNMHi1dxL5D8OmlMPZuRcGm3JajN2wWVivC7M_lb-YLm6iZz8NCmQp0G52f3wDyz-4ZdbZsk1TlOVcktQrWjFKtYG-XWGtBs_-EgVkTEk4E2u7GWH8Iovq1ooobI=w700-h700-k-no" alt=""></div><div class="float fr"><div class="big">5,0</div><div class="stars">★★★★★</div><small>23 відгуків на Google</small></div><div class="float fo" data-open hidden><i class="dot"></i><span></span></div></div>
 </div></header>
-<div class="marq" aria-hidden="true"><div><span>Торти на замовлення</span><b>♥</b><span>Бенто-торти</span><b>♥</b><span>Торти на замовлення</span><b>♥</b><span>Бенто-торти</span><b>♥</b><span>Торти на замовлення</span><b>♥</b><span>Бенто-торти</span><b>♥</b><span>Торти на замовлення</span><b>♥</b><span>Бенто-торти</span><b>♥</b></div></div>
+<div class="marq" aria-hidden="true"><div><span>Торти на замовлення</span><b>♥</b><span>Бенто-торти</span><b>♥</b><span>Капкейки</span><b>♥</b><span>Торти на замовлення</span><b>♥</b><span>Бенто-торти</span><b>♥</b><span>Капкейки</span><b>♥</b><span>Торти на замовлення</span><b>♥</b><span>Бенто-торти</span><b>♥</b><span>Капкейки</span><b>♥</b><span>Торти на замовлення</span><b>♥</b><span>Бенто-торти</span><b>♥</b><span>Капкейки</span><b>♥</b></div></div>
 <div class="w"><div class="stats rv" style="--cols:4"><div><b>5,0<i>★</i></b><span>оцінка на Google</span></div><div><b>23</b><span>відгуків клієнтів</span></div><div><b>10–14</b><span>пн</span></div><div><b>10–16</b><span>вт–нд</span></div></div></div>
 
 <section id="photo"><div class="w">
@@ -356,20 +360,26 @@ footer{padding:36px 0 110px;color:var(--m);font-size:13px;text-align:center;bord
 
 <section id="svc"><div class="w">
   <div class="head rv"><div><span class="tag">Послуги</span><h2>Послуги</h2></div>
-  <p>Ціну назвемо за телефоном — залежить від вашого випадку.</p></div>
-  <div class="svc svc-2">
+  <p>Ціни з прайсу в Instagram кондитерської; точну суму назвуть під ваше замовлення. </p></div>
+  <div class="svc svc-3">
     <div class="card rv img">
       <img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6daoZO1AtyWylQfEZddNO0uhtG-YYId-zFTy58hcL2F6cGwLBYjVLnwhGmcf8oqkvIChL-YEdM1Zk1FTfeuT1ez-oa6uzoh142Ey2xFULBJLvKq4Sh56qbU2hOJo0nCkC4AVi-EC4ZyDKC=w900-h900-k-no" alt="" loading="lazy">
       <span class="n">01</span>
-      <h3>Торти на замовлення</h3>
-      
-      <a href="tel:+380953218898">Дізнатися ціну <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <h3>Торти на замовлення</h3><p>Ванільний чи шоколадний оксамит, полуничне морозиво, червоний оксамит, медовик та інші начинки. Ціна залежить від начинки.</p>
+      <span class="price">від 1000 грн/кг</span>
+      <a href="tel:+380953218898">Записатися <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div><div class="card rv img">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb54j105k4RR1FIqprTvBVqss8m5DM7JW_3Mn1PfmzglLJ1HE0gL3PO3I0-KNZlM_KGRjyePnY55defQiUwCrR17i6I0At4wtpMKRmhp-j22Ekgif8QefqlyIIFvuF4FP_qPJSQCrKVXAM5t=w900-h900-k-no" alt="" loading="lazy">
+      <span class="n">02</span>
+      <h3>Бенто-торти</h3><p>0,7 кг (16×16 см) — 1000 грн, 1 кг (20×20 см) — 1300 грн. Можна додати напис або малюнок.</p>
+      <span class="price">від 1000 грн</span>
+      <a href="tel:+380953218898">Записатися <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div><div class="card rv solid">
       
-      <span class="n">02</span>
-      <h3>Бенто-торти</h3>
-      
-      <a href="tel:+380953218898">Дізнатися ціну <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <span class="n">03</span>
+      <h3>Капкейки</h3><p>Ванільні або шоколадні, з карамеллю чи вишнею. 6 шт — 650 грн, 9 шт — 1000 грн, 12 шт — 1300 грн.</p>
+      <span class="price">від 650 грн</span>
+      <a href="tel:+380953218898">Записатися <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
   </div>
   <p class="swipe m-only"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 12h14M13 6l6 6-6 6"/></svg>Гортайте вбік</p>
