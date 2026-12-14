@@ -224,6 +224,44 @@ footer{padding:36px 0 110px;color:var(--m);font-size:13px;text-align:center;bord
 .n-cakes .steps>div::before{font-style:italic}
 .n-cakes .score{font-style:italic}
 .n-cakes .map{filter:sepia(.25) saturate(.9)}
+.n-vet h1,.n-vet h2,.n-vet h3{font-weight:900;letter-spacing:-.015em}
+.n-vet .btn{border-radius:99px}
+.n-vet .collage .a1{border-radius:48px 48px 48px 12px;border:8px solid #fff;box-shadow:0 40px 70px -40px rgba(14,80,70,.45)}
+.n-vet .collage .a2{border-radius:50%;width:44%;height:auto;aspect-ratio:1;border:8px solid #fff}
+.n-vet .float{background:#fff}
+.n-vet .marq{transform:none;margin:0 -20px}
+.n-vet .hero::before{content:"";position:absolute;right:-140px;top:-120px;width:500px;height:500px;border-radius:50%;background:radial-gradient(closest-side,rgba(14,138,116,.16),transparent);pointer-events:none}
+.n-vet .ic{border-radius:50%}
+.n-vet .card.img::before{background:linear-gradient(180deg,rgba(8,40,34,0) 25%,rgba(8,40,34,.86) 88%)}
+.n-tires h1,.n-tires h2{text-transform:uppercase;letter-spacing:.01em}
+.n-tires .hero::after,.n-tires .cta::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;background:repeating-linear-gradient(90deg,#2a2c30 0 10px,transparent 10px 14px,#2a2c30 14px 24px,transparent 24px 34px);opacity:.9}
+.n-tires .marq{transform:none;margin:0 -20px}
+.n-tires .card .n,.n-tires .ic{border-radius:50%}
+.n-tires .collage .a2{border-radius:50%;width:44%;height:auto;aspect-ratio:1;border:6px solid var(--a)}
+.n-tires .btn{text-transform:uppercase;letter-spacing:.04em}
+.n-barber h1,.n-barber h2,.n-barber h3{text-transform:uppercase;font-weight:400;letter-spacing:.02em}
+.n-barber h1{line-height:.95}
+.n-barber .hero::after{content:"";position:absolute;right:0;top:0;bottom:0;width:10px;background:repeating-linear-gradient(-45deg,#b3261e 0 12px,#f3eee6 12px 24px,#1f3c88 24px 36px,#f3eee6 36px 48px);opacity:.85}
+.n-barber .marq{transform:none;margin:0 -20px;background:var(--s1);color:var(--a);border-block:1px solid var(--a)}
+.n-barber .marq div{font-weight:400;font-size:28px;letter-spacing:.08em}
+.n-barber .tag{letter-spacing:.24em}
+.n-barber .collage .a1{border:1px solid var(--a);padding:8px;background:var(--s1)}
+.n-barber .btn{text-transform:uppercase;letter-spacing:.12em}
+.n-flowers h1{font-weight:700;letter-spacing:-.01em;font-size:clamp(46px,9vw,96px)}
+.n-flowers h2,.n-flowers .card h3,.n-flowers .why h3,.n-flowers .steps h3{font-style:italic;font-weight:600}
+.n-flowers .btn{border-radius:99px}
+.n-flowers .tag{letter-spacing:.2em}
+.n-flowers .collage .a1{border-radius:999px 999px var(--r) var(--r);border:8px solid #fff;box-shadow:0 40px 70px -40px rgba(60,80,60,.45)}
+.n-flowers .collage .a2{border-radius:50%;width:46%;height:auto;aspect-ratio:1;border:8px solid #fff}
+.n-flowers .float{background:#fff}
+.n-flowers .marq{transform:rotate(-1.2deg)}
+.n-flowers .marq div{font-style:italic;font-weight:600}
+.n-flowers .hero::before{content:"";position:absolute;right:-160px;top:-120px;width:520px;height:520px;border-radius:50%;background:radial-gradient(closest-side,rgba(230,170,180,.4),transparent);pointer-events:none}
+.n-flowers .hero::after{content:"";position:absolute;left:-140px;bottom:-40px;width:380px;height:380px;border-radius:50%;background:radial-gradient(closest-side,rgba(150,190,150,.35),transparent);pointer-events:none;z-index:-1}
+.n-flowers .card.img::before{background:linear-gradient(180deg,rgba(30,45,35,0) 25%,rgba(30,45,35,.85) 88%)}
+.n-flowers .bento a:first-child{border-radius:999px 999px var(--r) var(--r)}
+.n-flowers .why>div{text-align:center}.n-flowers .ic{margin:0 auto 20px;border-radius:50%}
+
 
 .m-chips{display:none}
 @media(min-width:900px){.m-only{display:none!important}}
@@ -269,6 +307,10 @@ footer{padding:36px 0 110px;color:var(--m);font-size:13px;text-align:center;bord
   .why h3{font-size:20px;margin-bottom:4px}
   .n-cakes .why>div{text-align:left}
   .n-cakes .ic{margin:0}
+  .n-flowers .why>div{text-align:left}
+  .n-flowers .ic{margin:0}
+  .n-barber .hero::after{width:6px}
+  .n-tires .btn,.n-barber .btn{letter-spacing:.02em}
   .bento{grid-auto-rows:130px;gap:8px}
   /* шаги: номер слева */
   .steps{gap:22px}
