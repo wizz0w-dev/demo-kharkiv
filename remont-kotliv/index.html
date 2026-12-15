@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Ремонт газових колонок і котлів — ремонт з виїздом додому | Харків</title>
+<meta name="description" content="Ремонт газових колонок і котлів з виїздом додому. Майстер приїжджає, знаходить поломку й лагодить на місці.">
+<meta name="theme-color" content="#fbf6f0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Comfortaa:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf6f0;--s1:#ffffff;--s2:#f5ebe0;--line:#ead9c8;--t:#23201f;--m:#7a6d64;--a:#e8590c;--ai:#ffffff;--star:#f2a93b;--r:24px;--d:'Comfortaa',Manrope,sans-serif;--l:'Manrope',Manrope,sans-serif;color-scheme:light}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{background:var(--bg);color:var(--t);font:400 17px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+.hero{overflow-x:clip}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+svg{width:20px;height:20px;flex:none}
+h1,h2,h3{font-family:var(--d);line-height:1.02;letter-spacing:-.01em;overflow-wrap:break-word;hyphens:manual}
+.w{max-width:1200px;margin:0 auto;padding:0 20px}
+.muted{color:var(--m)}
+.demo{background:#000;color:#9a9a9a;font-size:12px;text-align:center;padding:6px 12px}
+.demo b{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 24px;border-radius:calc(var(--r)/2);font-weight:800;font-size:15px;letter-spacing:.02em;border:1px solid var(--line);background:var(--s1);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--a);color:var(--ai);border-color:var(--a)}
+.btn.p:hover{box-shadow:0 14px 30px -10px var(--a)}
+.btn.dark{background:var(--ai);color:var(--a);border-color:var(--ai)}
+.btn.wide{width:100%}
+.tag{display:inline-flex;gap:10px;align-items:center;font-family:var(--l);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--a)}
+.tag::before{content:"";width:26px;height:2px;background:currentColor}
+
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:28px;height:66px}
+.logo{font-family:var(--d);font-weight:800;font-size:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.logo i{color:var(--a);font-style:normal}
+nav ul{display:none;list-style:none;gap:26px;padding:0;margin-left:auto;font-size:14px;font-weight:700;color:var(--m)}
+nav ul a:hover{color:var(--t)}
+nav .btn{margin-left:auto;min-height:42px;padding:0 14px;font-size:13px;white-space:nowrap;flex:none}
+nav .btn svg{width:16px;height:16px}
+
+.hero{padding:44px 0 64px;position:relative}
+.hero .w{display:grid;gap:44px}
+.hero h1{font-size:clamp(46px,9vw,96px);margin:18px 0 18px;font-weight:800}
+.lead{font-size:19px;color:color-mix(in srgb,var(--t) 80%,var(--bg));max-width:44ch;margin-bottom:28px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero-phone{display:inline-block;margin-top:26px;font-family:var(--d);font-weight:700;font-size:clamp(24px,4vw,32px)}
+.hero-addr{color:var(--m);margin-top:4px}
+.collage{position:relative;height:440px}
+.collage .ph{position:absolute;overflow:hidden;border-radius:var(--r);border:1px solid var(--line);background:var(--s1)}
+.collage .a1{inset:0 16% 16% 0}
+.collage .a1.solo{inset:0 0 10% 0}
+.collage .a2{right:0;bottom:0;width:52%;height:50%;border:6px solid var(--bg)}
+.float{position:absolute;background:var(--s2);border:1px solid var(--line);border-radius:14px;padding:14px 18px;box-shadow:0 24px 40px -14px rgba(0,0,0,.55);animation:bob 5s ease-in-out infinite}
+.fr{left:-8px;bottom:24px}
+.fo{right:6%;top:14px;animation-delay:-2.5s;display:flex;gap:10px;align-items:center;font-weight:800;font-size:14px}
+.float .big{font-family:var(--d);font-size:42px;font-weight:800;color:var(--a);line-height:1}
+.float small,.sign small{color:var(--m);font-size:13px;display:block}
+.stars{color:var(--star);letter-spacing:2px}
+.dot{width:10px;height:10px;border-radius:50%;background:#2fcf78;box-shadow:0 0 0 5px rgba(47,207,120,.22)}
+.closed .dot{background:#ff5d5d;box-shadow:0 0 0 5px rgba(255,93,93,.2)}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.sign{background:var(--s1);border:1px solid var(--line);border-radius:var(--r);padding:30px;display:grid;gap:26px;position:relative;overflow:hidden}
+.sign-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
+.chip-open{display:inline-flex;gap:10px;align-items:center;font-weight:800;font-size:14px;padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--s2)}
+.sign-rate{display:flex;gap:18px;align-items:center}
+.sign-rate .big{font-family:var(--d);font-size:96px;font-weight:800;line-height:.9;color:var(--a)}
+.sign-addr{display:flex;gap:12px;font-size:20px;font-weight:700;padding-top:22px;border-top:1px dashed var(--line)}
+.sign-addr svg{color:var(--a);width:24px;height:24px;margin-top:2px}
+
+.marq{background:var(--a);color:var(--ai);overflow:hidden;transform:rotate(-1.6deg);margin:10px -20px 0;border-block:3px solid var(--ai)}
+.marq div{display:flex;gap:34px;white-space:nowrap;padding:15px 0;font-family:var(--d);font-weight:800;font-size:24px;animation:mq 30s linear infinite;width:max-content}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+.stats{display:grid;grid-template-columns:repeat(2,1fr);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:76px;background:var(--s1)}
+.stats div{padding:24px 20px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0}
+.stats b{display:block;font-family:var(--d);font-weight:800;font-size:clamp(30px,5vw,44px);line-height:1;margin-bottom:8px;white-space:nowrap}
+.stats b i{font-style:normal;color:var(--a)}
+.stats span{color:var(--m);font-size:14px}
+
+section{padding:88px 0}
+.alt{background:var(--s1);border-block:1px solid var(--line)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px;margin-bottom:38px}
+.head h2{font-size:clamp(36px,6.4vw,66px);margin-top:12px;font-weight:800}
+.head p{color:var(--m);max-width:40ch}
+#cont .head h2{font-size:clamp(26px,6.4vw,56px)}
+.hl h2{overflow-wrap:anywhere}
+
+.hlsec{padding-bottom:0}
+.hl{background:var(--a);color:var(--ai);border-radius:var(--r);padding:36px 28px;display:grid;gap:24px;align-items:center;position:relative;overflow:hidden}
+.hl .tag{color:var(--ai)}
+.hl h2{font-size:clamp(28px,4.6vw,46px);margin:12px 0;max-width:20ch}
+.hl p{max-width:56ch;opacity:.85}
+
+.svc{display:grid;gap:14px}
+.card{position:relative;min-height:260px;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;padding:26px;border:1px solid var(--line);background:var(--s1);isolation:isolate}
+.card img{position:absolute;inset:0;z-index:-2;transition:transform .6s}
+.card.img::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.05) 10%,rgba(0,0,0,.9) 85%)}
+.card.img{color:#fff;border-color:transparent}
+.card.img p{color:rgba(255,255,255,.8)}
+.card .price{align-self:flex-start;padding:5px 12px;border-radius:99px;background:var(--a);color:var(--ai)!important;font-size:15px}
+.card.solid .price{background:var(--ai);color:var(--a)!important}
+.card.img a,.card.img .n{color:#fff}
+.card:hover img{transform:scale(1.06)}
+.card .n{position:absolute;top:22px;left:26px;font-family:var(--l);font-weight:800;font-size:13px;color:var(--a);border:1px solid currentColor;border-radius:99px;padding:4px 12px}
+.card h3{font-size:clamp(24px,2.6vw,30px);font-weight:800}
+.card p{color:var(--m);font-size:15px}
+.card .price{font-weight:800;color:var(--a)}
+.card a{display:inline-flex;gap:8px;align-items:center;font-weight:800;font-size:14px;color:var(--a);margin-top:6px}
+.card a svg{width:18px;height:18px;transition:transform .2s}
+.card a:hover svg{transform:translateX(4px)}
+.card.solid{background:var(--a);color:var(--ai);border-color:var(--a)}
+.card.solid .n,.card.solid a,.card.solid .price{color:var(--ai)}
+.card.solid p{color:var(--ai);opacity:.8}
+.card:not(.img):not(.solid){min-height:200px}
+
+.why{display:grid;gap:14px}
+.why>div{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:30px 26px;transition:transform .25s,border-color .25s}
+.why>div:hover{border-color:var(--a);transform:translateY(-4px)}
+.ic{width:58px;height:58px;border-radius:calc(var(--r)/1.4);background:color-mix(in srgb,var(--a) 14%,transparent);color:var(--a);display:grid;place-items:center;margin-bottom:22px}
+.ic svg{width:28px;height:28px}
+.why h3{font-size:24px;margin-bottom:8px;font-weight:800}
+.why p{color:var(--m)}
+
+.bento{display:grid;grid-template-columns:repeat(2,1fr);grid-auto-rows:160px;gap:10px}
+.bento a{border-radius:calc(var(--r)/1.2);overflow:hidden;background:var(--s1)}
+.bento a:first-child{grid-row:span 2;grid-column:span 2}
+.bento img{transition:transform .5s}
+.bento a:hover img{transform:scale(1.05)}
+
+.steps-sec{padding-top:20px}
+.steps{display:grid;gap:34px;position:relative}
+.steps>div{position:relative;padding-top:84px;counter-increment:s}
+.steps{counter-reset:s}
+.steps>div::before{content:"0" counter(s);position:absolute;top:0;left:0;font-family:var(--d);font-weight:800;font-size:68px;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--a)}
+.steps h3{font-size:26px;margin-bottom:6px;font-weight:800}
+.steps p{color:var(--m)}
+
+.rev-sec{padding-top:0}
+.rev{display:grid;gap:30px;background:var(--s1);border:1px solid var(--line);border-radius:var(--r);padding:36px 28px}
+.score{font-family:var(--d);font-weight:800;font-size:120px;line-height:.9;color:var(--a)}
+.rev-score .stars{font-size:22px;margin-top:6px}
+.rev-score p{color:var(--m);margin-top:6px}
+.rev blockquote{font-size:19px;line-height:1.5}
+.rev blockquote+blockquote{margin-top:16px;padding-top:16px;border-top:1px dashed var(--line)}
+.rev blockquote b{color:var(--a)}
+.note{color:var(--m);font-size:13px;margin-top:16px}
+.more{display:inline-flex;gap:8px;align-items:center;margin-top:16px;color:var(--a);font-weight:800}
+
+.cta-sec{padding-top:0}
+.cta{position:relative;border-radius:calc(var(--r) * 1.6);overflow:hidden;padding:76px 24px;text-align:center;isolation:isolate;background:var(--a);color:var(--ai)}
+.cta img{position:absolute;inset:0;z-index:-2}
+.cta.with-img::before{content:"";position:absolute;inset:0;z-index:-1;background:color-mix(in srgb,var(--a) 88%,transparent)}
+.cta h2{font-size:clamp(34px,6vw,66px);max-width:18ch;margin:0 auto 14px;font-weight:800}
+.cta p{max-width:46ch;margin:0 auto 18px;opacity:.85}
+.cta-phone{display:block;font-family:var(--d);font-weight:800;font-size:clamp(40px,8vw,84px);margin-bottom:26px;line-height:1.1}
+
+.cont{display:grid;gap:16px}
+.box{background:var(--s1);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:9px 0;border-bottom:1px solid var(--line)}
+.hours td+td{text-align:right}
+.hours tr.today{color:var(--a);font-weight:800}
+.map{border:0;width:100%;height:100%;min-height:340px;border-radius:var(--r);background:var(--s1)}
+.soc{display:flex;flex-wrap:wrap;gap:8px}
+.soc a{display:inline-flex;align-items:center;gap:8px;padding:9px 14px 9px 11px;border-radius:99px;border:1px solid var(--line);background:var(--bg);font-size:14px;font-weight:700}
+.soc a svg{width:18px;height:18px;color:var(--a)}
+footer{padding:36px 0 110px;color:var(--m);font-size:13px;text-align:center;border-top:1px solid var(--line)}
+.sticky{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:30;display:flex;gap:8px}
+.sticky .btn{flex:1;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+.sticky .btn:last-child{flex:0 0 58px;padding:0}
+
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.rv.on{opacity:1;transform:none}
+.no-js .rv{opacity:1;transform:none}
+
+/* ── характер ниш */
+.n-auto h1,.n-auto h2,.n-auto h3,.n-auto .marq div,.n-auto .btn{text-transform:uppercase}
+.n-auto h1{letter-spacing:.005em}
+.n-auto .btn{letter-spacing:.06em}
+
+.n-energy .hero::after,.n-energy .cta::after,.n-energy .hl::after{content:"";position:absolute;left:0;right:0;bottom:0;height:12px;background:repeating-linear-gradient(-45deg,var(--a) 0 14px,#0c0c0d 14px 28px)}
+.n-energy .cta::after,.n-energy .hl::after{background:repeating-linear-gradient(-45deg,#0c0c0d 0 14px,transparent 14px 28px);opacity:.9}
+.n-energy .hero h1{font-size:clamp(38px,7.4vw,82px)}
+.n-energy .marq{transform:none;margin:0 -20px}
+.n-energy .card .n{border-radius:4px}
+.n-energy h2{letter-spacing:-.02em}
+
+.n-gadgets{background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;background-attachment:fixed}
+.n-gadgets section,.n-gadgets .hero,.n-gadgets footer{background:color-mix(in srgb,var(--bg) 90%,transparent)}
+.n-gadgets .alt{background:color-mix(in srgb,var(--s1) 94%,transparent)}
+.n-gadgets .hero h1{font-size:clamp(40px,7.6vw,84px)}
+.n-gadgets .tag{letter-spacing:.04em;text-transform:none;font-size:13px}
+.n-gadgets .tag::before{display:none}
+.n-gadgets .stats b,.n-gadgets .card .n,.n-gadgets .hero-phone{font-family:var(--l)}
+.n-gadgets .marq{transform:none;margin:0 -20px;background:var(--s1);color:var(--a);border-block:1px solid var(--line)}
+.n-gadgets .marq div{font-family:var(--l);font-size:18px;font-weight:700}
+.n-gadgets .collage .a1::after,.n-gadgets .card::after{content:"";position:absolute;inset:10px;border:1px solid var(--a);opacity:0;transition:opacity .3s;pointer-events:none;border-radius:calc(var(--r) - 4px);-webkit-mask:linear-gradient(#000 0 0) top left/22px 22px no-repeat,linear-gradient(#000 0 0) top right/22px 22px no-repeat,linear-gradient(#000 0 0) bottom left/22px 22px no-repeat,linear-gradient(#000 0 0) bottom right/22px 22px no-repeat}
+.n-gadgets .collage .a1::after,.n-gadgets .card:hover::after{opacity:1}
+.n-gadgets .ic{border-radius:8px;border:1px solid color-mix(in srgb,var(--a) 40%,transparent)}
+
+.n-cakes h1{font-weight:800;letter-spacing:-.02em;font-size:clamp(44px,8.6vw,92px)}
+.n-cakes h2,.n-cakes .card h3,.n-cakes .why h3,.n-cakes .steps h3{font-style:italic;font-weight:600}
+.n-cakes .head h2{font-weight:600}
+.n-cakes .btn{border-radius:99px}
+.n-cakes .tag{letter-spacing:.18em}
+.n-cakes .collage .a1{border-radius:999px 999px var(--r) var(--r);border:8px solid #fff;box-shadow:0 40px 70px -40px rgba(120,40,60,.5)}
+.n-cakes .collage .a2{border-radius:50%;width:46%;height:auto;aspect-ratio:1;border:8px solid #fff}
+.n-cakes .float{background:#fff}
+.n-cakes .marq{transform:rotate(-1.2deg)}
+.n-cakes .marq div{font-style:italic;font-weight:600}
+.n-cakes .hero::before{content:"";position:absolute;right:-160px;top:-120px;width:520px;height:520px;border-radius:50%;background:radial-gradient(closest-side,rgba(240,180,170,.45),transparent);pointer-events:none}
+.n-cakes .hero::after{content:"";position:absolute;left:-140px;bottom:-40px;width:380px;height:380px;border-radius:50%;background:radial-gradient(closest-side,rgba(250,215,160,.45),transparent);pointer-events:none;z-index:-1}
+.n-cakes .card.img::before{background:linear-gradient(180deg,rgba(60,20,30,0) 25%,rgba(60,20,30,.85) 88%)}
+.n-cakes .why>div{text-align:center}
+.n-cakes .ic{margin:0 auto 20px;border-radius:50%}
+.n-cakes .bento a{border-radius:var(--r)}
+.n-cakes .bento a:first-child{border-radius:999px 999px var(--r) var(--r)}
+.n-cakes .steps>div::before{font-style:italic}
+.n-cakes .score{font-style:italic}
+.n-cakes .map{filter:sepia(.25) saturate(.9)}
+.n-vet h1,.n-vet h2,.n-vet h3{font-weight:900;letter-spacing:-.015em}
+.n-vet .btn{border-radius:99px}
+.n-vet .collage .a1{border-radius:48px 48px 48px 12px;border:8px solid #fff;box-shadow:0 40px 70px -40px rgba(14,80,70,.45)}
+.n-vet .collage .a2{border-radius:50%;width:44%;height:auto;aspect-ratio:1;border:8px solid #fff}
+.n-vet .float{background:#fff}
+.n-vet .marq{transform:none;margin:0 -20px}
+.n-vet .hero::before{content:"";position:absolute;right:-140px;top:-120px;width:500px;height:500px;border-radius:50%;background:radial-gradient(closest-side,rgba(14,138,116,.16),transparent);pointer-events:none}
+.n-vet .ic{border-radius:50%}
+.n-vet .card.img::before{background:linear-gradient(180deg,rgba(8,40,34,0) 25%,rgba(8,40,34,.86) 88%)}
+.n-tires h1,.n-tires h2{text-transform:uppercase;letter-spacing:.01em}
+.n-tires .hero::after,.n-tires .cta::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;background:repeating-linear-gradient(90deg,#2a2c30 0 10px,transparent 10px 14px,#2a2c30 14px 24px,transparent 24px 34px);opacity:.9}
+.n-tires .marq{transform:none;margin:0 -20px}
+.n-tires .card .n,.n-tires .ic{border-radius:50%}
+.n-tires .collage .a2{border-radius:50%;width:44%;height:auto;aspect-ratio:1;border:6px solid var(--a)}
+.n-tires .btn{text-transform:uppercase;letter-spacing:.04em}
+.n-barber h1,.n-barber h2,.n-barber h3{text-transform:uppercase;font-weight:400;letter-spacing:.02em}
+.n-barber h1{line-height:.95}
+.n-barber .hero::after{content:"";position:absolute;right:0;top:0;bottom:0;width:10px;background:repeating-linear-gradient(-45deg,#b3261e 0 12px,#f3eee6 12px 24px,#1f3c88 24px 36px,#f3eee6 36px 48px);opacity:.85}
+.n-barber .marq{transform:none;margin:0 -20px;background:var(--s1);color:var(--a);border-block:1px solid var(--a)}
+.n-barber .marq div{font-weight:400;font-size:28px;letter-spacing:.08em}
+.n-barber .tag{letter-spacing:.24em}
+.n-barber .collage .a1{border:1px solid var(--a);padding:8px;background:var(--s1)}
+.n-barber .btn{text-transform:uppercase;letter-spacing:.12em}
+.n-autoelec h1,.n-autoelec h2,.n-autoelec h3,.n-autoelec .btn{text-transform:uppercase}
+.n-autoelec h1{letter-spacing:.01em;line-height:.94}
+.n-autoelec .btn{letter-spacing:.08em}
+.n-autoelec .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:linear-gradient(90deg,#7a3f16,#d9823b 30%,#f6c08a 50%,#d9823b 70%,#7a3f16)}
+.n-autoelec .hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(217,130,59,.05) 0 2px,transparent 2px 7px);-webkit-mask:linear-gradient(90deg,transparent 40%,#000);mask:linear-gradient(90deg,transparent 40%,#000);pointer-events:none}
+.n-autoelec .marq{transform:none;margin:0 -20px;background:var(--s1);color:var(--a);border-block:2px solid var(--a)}
+.n-autoelec .marq div{text-transform:uppercase;letter-spacing:.06em}
+.n-autoelec .collage .a1{border:2px solid var(--a);box-shadow:8px 8px 0 -2px #5a2f12}
+.n-autoelec .card .n,.n-autoelec .ic{border-radius:2px}
+.n-autoelec .ic{border:1px solid color-mix(in srgb,var(--a) 45%,transparent)}
+.n-autoelec .tag{letter-spacing:.2em}
+.n-boiler h1,.n-boiler h2,.n-boiler h3{font-weight:700;letter-spacing:-.02em}
+.n-boiler .btn{border-radius:99px}
+.n-boiler .btn.p{background:linear-gradient(135deg,#f08c1a,#e8590c 60%,#d1410c);border-color:transparent}
+.n-boiler .collage .a1{border-radius:999px 999px var(--r) var(--r);border:8px solid #fff;box-shadow:0 40px 70px -40px rgba(200,80,20,.5)}
+.n-boiler .collage .a2{border-radius:50%;width:44%;height:auto;aspect-ratio:1;border:8px solid #fff;box-shadow:0 0 0 4px #2f6fe0}
+.n-boiler .float{background:#fff}
+.n-boiler .marq{transform:rotate(-1.2deg);background:linear-gradient(90deg,#e8590c,#f08c1a);color:#fff;border-block:3px solid #2f6fe0}
+.n-boiler .hero::before{content:"";position:absolute;right:-160px;top:-120px;width:520px;height:520px;border-radius:50%;background:radial-gradient(closest-side,rgba(240,130,40,.22),transparent);pointer-events:none}
+.n-boiler .hero::after{content:"";position:absolute;left:-120px;bottom:-60px;width:360px;height:360px;border-radius:50%;background:radial-gradient(closest-side,rgba(47,111,224,.12),transparent);pointer-events:none;z-index:-1}
+.n-boiler .ic{border-radius:50% 50% 50% 50%/60% 60% 40% 40%}
+.n-boiler .card.img::before{background:linear-gradient(180deg,rgba(60,25,10,0) 25%,rgba(60,25,10,.86) 88%)}
+.n-tow h1,.n-tow h2,.n-tow h3,.n-tow .btn{text-transform:uppercase}
+.n-tow h1,.n-tow h2{font-weight:400;letter-spacing:0;line-height:1.04}
+.n-tow .btn{letter-spacing:.06em;border-radius:2px}
+.n-tow .hero::after,.n-tow .cta::after,.n-tow .hl::after{content:"";position:absolute;left:0;right:0;bottom:0;height:16px;background:repeating-linear-gradient(45deg,var(--a) 0 18px,#0a0a0a 18px 36px)}
+.n-tow .cta::after,.n-tow .hl::after{top:0;bottom:auto;background:repeating-linear-gradient(45deg,#0a0a0a 0 18px,transparent 18px 36px)}
+.n-tow .marq{transform:rotate(1.4deg);border-block:5px solid #0a0a0a;outline:4px solid var(--a)}
+.n-tow .marq div{font-weight:400;text-transform:uppercase}
+.n-tow .collage .a1{border:4px solid var(--a)}
+.n-tow .collage .a2{border-color:#0a0a0a;outline:4px solid var(--a)}
+.n-tow .card .n,.n-tow .ic{border-radius:2px}
+.n-tow .ic{background:var(--a);color:var(--ai)}
+.n-tow .stats b{color:var(--a)}
+.n-tint h1,.n-tint h2{font-weight:800;letter-spacing:-.02em}
+.n-tint h1{font-style:italic}
+.n-tint .btn{border-radius:99px}
+.n-tint .btn.p{background:linear-gradient(120deg,#9b8cff,#6fd3ff);border-color:transparent}
+.n-tint .hero::before{content:"";position:absolute;right:-200px;top:-160px;width:640px;height:640px;border-radius:50%;background:radial-gradient(closest-side,rgba(155,140,255,.2),rgba(111,211,255,.06) 60%,transparent);pointer-events:none}
+.n-tint .collage .ph::after,.n-tint .card.img::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.16) 45%,transparent 55%);pointer-events:none}
+.n-tint .card.img::after{z-index:-1}
+.n-tint .collage .a1{box-shadow:0 40px 80px -40px rgba(155,140,255,.55)}
+.n-tint .collage .a2{border-color:var(--s2)}
+.n-tint .marq{transform:none;margin:0 -20px;background:linear-gradient(90deg,#1a1d25,#25223f,#1a1d25);color:#c4b8ff;border-block:1px solid var(--line)}
+.n-tint .marq div{font-style:italic;letter-spacing:.04em}
+.n-tint .why>div,.n-tint .box{background:linear-gradient(160deg,var(--s2),var(--bg) 70%)}
+.n-tint .ic{border-radius:12px;border:1px solid color-mix(in srgb,var(--a) 40%,transparent)}
+.n-tint .card.img::before{background:linear-gradient(180deg,rgba(10,10,25,0) 25%,rgba(10,10,25,.88) 88%)}
+.n-glass h1,.n-glass h2,.n-glass h3{font-weight:400;letter-spacing:-.005em}
+.n-glass .tag{letter-spacing:.24em;font-weight:700}
+.n-glass .btn{border-radius:2px;letter-spacing:.06em}
+.n-glass .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.9) 38%,transparent 46%),linear-gradient(120deg,transparent 50%,rgba(170,220,228,.35) 54%,transparent 60%);pointer-events:none;z-index:-1}
+.n-glass .collage .a1{border:1px solid rgba(31,127,140,.25);padding:10px;background:rgba(255,255,255,.55);backdrop-filter:blur(6px);box-shadow:0 30px 60px -40px rgba(20,80,90,.5)}
+.n-glass .collage .a2{border:10px solid rgba(255,255,255,.8);box-shadow:0 20px 40px -24px rgba(20,80,90,.5)}
+.n-glass .collage .ph::after,.n-glass .card.img::after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.28),transparent 40%);pointer-events:none}
+.n-glass .card.img::after{z-index:-1}
+.n-glass .float{background:rgba(255,255,255,.75);backdrop-filter:blur(10px)}
+.n-glass .marq{transform:none;margin:0 -20px;background:var(--s1);color:var(--a);border-block:1px solid var(--line)}
+.n-glass .marq div{font-weight:400;letter-spacing:.06em}
+.n-glass .why>div{background:linear-gradient(160deg,#fff,var(--bg));box-shadow:inset 0 1px 0 #fff}
+.n-glass .ic{border-radius:2px;transform:rotate(45deg)}
+.n-glass .ic svg{transform:rotate(-45deg)}
+.n-glass .card.img::before{background:linear-gradient(180deg,rgba(10,35,42,0) 25%,rgba(10,35,42,.82) 88%)}
+.n-selfgarage h1,.n-selfgarage h2,.n-selfgarage h3,.n-selfgarage .btn{text-transform:uppercase}
+.n-selfgarage h1,.n-selfgarage h2{font-weight:800;letter-spacing:.01em}
+.n-selfgarage .btn{letter-spacing:.08em;border-radius:2px}
+.n-selfgarage .tag{color:var(--t)}
+.n-selfgarage .tag::before{height:8px;width:8px;background:var(--a)}
+.n-selfgarage .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(90deg,var(--t) 0 2px,transparent 2px 22px),linear-gradient(var(--t),var(--t)) bottom/100% 2px no-repeat;opacity:.5}
+.n-selfgarage .marq{transform:none;margin:0 -20px;background:var(--t);color:var(--bg);border-block:4px solid var(--a)}
+.n-selfgarage .marq div{text-transform:uppercase;letter-spacing:.06em}
+.n-selfgarage .collage .a1{border:2px solid var(--t);box-shadow:10px 10px 0 var(--a)}
+.n-selfgarage .collage .a2{border-color:var(--bg);outline:2px solid var(--t)}
+.n-selfgarage .card,.n-selfgarage .why>div{border:2px solid var(--t)}
+.n-selfgarage .card .n,.n-selfgarage .ic{border-radius:0}
+.n-selfgarage .ic{background:var(--t);color:var(--a)}
+.n-selfgarage .card.img::before{background:linear-gradient(180deg,rgba(20,28,40,0) 25%,rgba(20,28,40,.88) 88%)}
+
+.n-appliance h1,.n-appliance h2{font-weight:800;letter-spacing:-.02em}
+.n-appliance .btn{border-radius:99px}
+.n-appliance .collage .a1{border-radius:50% 50% var(--r) var(--r)/40% 40% var(--r) var(--r);border:8px solid #fff;box-shadow:0 40px 70px -40px rgba(20,70,150,.45)}
+.n-appliance .collage .a2{border-radius:50%;width:44%;height:auto;aspect-ratio:1;border:10px solid #fff;box-shadow:inset 0 0 0 6px var(--a)}
+.n-appliance .float{background:#fff}
+.n-appliance .marq{transform:none;margin:0 -20px}
+.n-appliance .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 18%,rgba(23,103,224,.14) 0 70px,transparent 71px),radial-gradient(circle at 70% 70%,rgba(23,103,224,.08) 0 40px,transparent 41px),radial-gradient(circle at 95% 55%,rgba(23,103,224,.1) 0 24px,transparent 25px);pointer-events:none}
+.n-appliance .ic{border-radius:50%}
+.n-appliance .card.img::before{background:linear-gradient(180deg,rgba(10,30,60,0) 25%,rgba(10,30,60,.86) 88%)}
+.n-shoes h1,.n-shoes h2{font-weight:400;letter-spacing:0}
+.n-shoes .card,.n-shoes .why>div,.n-shoes .collage .a1{outline:2px dashed rgba(224,145,63,.55);outline-offset:-10px}
+.n-shoes .collage .a2{border:6px solid var(--s2);transform:rotate(3deg)}
+.n-shoes .collage .a1{transform:rotate(-1.5deg)}
+.n-shoes .marq{background:var(--s2);color:var(--a);border-block:2px dashed var(--a)}
+.n-shoes .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(closest-side at 80% 30%,rgba(224,145,63,.14),transparent);pointer-events:none}
+.n-shoes .tag{letter-spacing:.18em}
+.n-nails h1{font-weight:700;letter-spacing:-.02em}
+.n-nails h2,.n-nails h3{font-weight:700}
+.n-nails .btn{border-radius:99px}
+.n-nails .collage .a1{border-radius:999px 999px 40px 40px;border:8px solid #fff;box-shadow:0 40px 70px -40px rgba(140,40,70,.45)}
+.n-nails .collage .a2{border-radius:999px;width:40%;height:auto;aspect-ratio:3/4;border:8px solid #fff}
+.n-nails .float{background:#fff}
+.n-nails .marq{transform:rotate(-1.5deg);background:var(--a);color:#fff}
+.n-nails .hero::before{content:"";position:absolute;right:-160px;top:-140px;width:540px;height:540px;border-radius:50%;background:radial-gradient(closest-side,rgba(240,170,185,.45),transparent);pointer-events:none}
+.n-nails .ic{border-radius:50%}
+.n-nails .bento a:first-child{border-radius:999px 999px var(--r) var(--r)}
+.n-nails .card.img::before{background:linear-gradient(180deg,rgba(60,15,30,0) 25%,rgba(60,15,30,.84) 88%)}
+.n-atelier h1,.n-atelier h2,.n-atelier h3{font-weight:700;letter-spacing:-.01em}
+.n-atelier h2 em,.n-atelier .tag{font-style:italic}
+.n-atelier .hero::after{content:"";position:absolute;left:0;right:0;bottom:22px;border-top:2px dashed var(--a);opacity:.7}
+.n-atelier .collage .a1{border:1px solid var(--line);padding:10px;background:var(--s1);box-shadow:0 30px 60px -40px rgba(30,40,70,.5)}
+.n-atelier .collage .a2{border:10px solid var(--s1);box-shadow:0 20px 40px -24px rgba(30,40,70,.5);transform:rotate(-3deg)}
+.n-atelier .float{background:var(--s1)}
+.n-atelier .marq{transform:none;margin:0 -20px;background:var(--text);color:var(--bg)}
+.n-atelier .card,.n-atelier .why>div{outline:1.5px dashed var(--line);outline-offset:-8px}
+.n-atelier .card.img::before{background:linear-gradient(180deg,rgba(20,26,45,0) 25%,rgba(20,26,45,.86) 88%)}
+.n-coffee h1,.n-coffee h2,.n-coffee h3{font-weight:700;letter-spacing:.01em}
+.n-coffee h1{line-height:.92}
+.n-coffee .btn{border-radius:99px}
+.n-coffee .collage .a1{border-radius:999px 999px var(--r) var(--r)}
+.n-coffee .collage .a2{border-radius:50%;width:44%;height:auto;aspect-ratio:1;border:8px solid var(--bg);box-shadow:0 0 0 2px var(--a)}
+.n-coffee .marq{transform:none;margin:0 -20px;background:var(--a);color:var(--bg)}
+.n-coffee .marq div{font-family:'Yanone Kaffeesatz',sans-serif;font-size:34px}
+.n-coffee .hero::before{content:"";position:absolute;right:-180px;top:-160px;width:560px;height:560px;border-radius:50%;background:radial-gradient(closest-side,rgba(227,177,122,.16),transparent);pointer-events:none}
+.n-coffee .ic{border-radius:50%}
+.n-groom h1,.n-groom h2,.n-groom h3{font-weight:900;letter-spacing:-.015em}
+.n-groom .btn{border-radius:99px}
+.n-groom .collage .a1{border-radius:60px 60px 60px 14px;border:8px solid #fff;box-shadow:0 40px 70px -40px rgba(60,40,120,.4)}
+.n-groom .collage .a2{border-radius:50%;width:44%;height:auto;aspect-ratio:1;border:8px solid #fff;box-shadow:0 0 0 4px var(--a)}
+.n-groom .float{background:#fff}
+.n-groom .marq{transform:rotate(1.2deg);background:var(--a);color:#fff}
+.n-groom .hero::before{content:"";position:absolute;left:-160px;top:-120px;width:500px;height:500px;border-radius:50%;background:radial-gradient(closest-side,rgba(240,98,63,.14),transparent);pointer-events:none}
+.n-groom .ic{border-radius:50%}
+.n-groom .card.img::before{background:linear-gradient(180deg,rgba(30,25,60,0) 25%,rgba(30,25,60,.84) 88%)}
+.n-flowers h1{font-weight:700;letter-spacing:-.01em;font-size:clamp(46px,9vw,96px)}
+.n-flowers h2,.n-flowers .card h3,.n-flowers .why h3,.n-flowers .steps h3{font-style:italic;font-weight:600}
+.n-flowers .btn{border-radius:99px}
+.n-flowers .tag{letter-spacing:.2em}
+.n-flowers .collage .a1{border-radius:999px 999px var(--r) var(--r);border:8px solid #fff;box-shadow:0 40px 70px -40px rgba(60,80,60,.45)}
+.n-flowers .collage .a2{border-radius:50%;width:46%;height:auto;aspect-ratio:1;border:8px solid #fff}
+.n-flowers .float{background:#fff}
+.n-flowers .marq{transform:rotate(-1.2deg)}
+.n-flowers .marq div{font-style:italic;font-weight:600}
+.n-flowers .hero::before{content:"";position:absolute;right:-160px;top:-120px;width:520px;height:520px;border-radius:50%;background:radial-gradient(closest-side,rgba(230,170,180,.4),transparent);pointer-events:none}
+.n-flowers .hero::after{content:"";position:absolute;left:-140px;bottom:-40px;width:380px;height:380px;border-radius:50%;background:radial-gradient(closest-side,rgba(150,190,150,.35),transparent);pointer-events:none;z-index:-1}
+.n-flowers .card.img::before{background:linear-gradient(180deg,rgba(30,45,35,0) 25%,rgba(30,45,35,.85) 88%)}
+.n-flowers .bento a:first-child{border-radius:999px 999px var(--r) var(--r)}
+.n-flowers .why>div{text-align:center}.n-flowers .ic{margin:0 auto 20px;border-radius:50%}
+
+
+.m-chips{display:none}
+@media(min-width:900px){.m-only{display:none!important}}
+.sticky{transform:translateY(140%);transition:transform .3s ease}
+.sticky.show{transform:none}
+@media(max-width:899px){
+  section{padding:60px 0}
+  .head{margin-bottom:26px}
+  .head h2{font-size:clamp(32px,9vw,44px)}
+  .hero{padding:30px 0 44px}
+  .hero.has-ph{background:linear-gradient(180deg,color-mix(in srgb,var(--bg) 55%,transparent) 0%,color-mix(in srgb,var(--bg) 82%,transparent) 45%,var(--bg) 100%),var(--hero) center/cover no-repeat}
+  .hero.has-ph .collage{display:none}
+  .hero.has-ph .lead{color:var(--t)}
+  .m-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+  .m-chip{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:99px;background:color-mix(in srgb,var(--s2) 85%,transparent);border:1px solid var(--line);font-size:13px;font-weight:700;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  .m-chip b{color:var(--star)}
+  .m-chip .dot{width:8px;height:8px;box-shadow:0 0 0 4px rgba(47,207,120,.22)}
+  .hero h1{margin:14px 0 14px}
+  .lead{font-size:17px;margin-bottom:22px}
+  .hero-ctas{display:grid;grid-template-columns:1fr auto;gap:10px}
+  .hero-ctas .btn{padding:0 18px}
+  .hero-ctas .btn:last-child{width:56px;padding:0}
+  .d-only{display:none}
+  .hero-phone{margin-top:20px}
+  .sign{display:none}
+  .logo{font-size:16px}
+  .hero:not(.has-ph){padding-bottom:20px}
+  .sign-rate .big{font-size:72px}
+  .marq div{font-size:20px;padding:12px 0}
+  .stats{margin-top:56px}
+  .stats div{padding:18px 16px}
+  /* услуги: листаем пальцем */
+  .svc{display:grid;grid-auto-flow:column;grid-auto-columns:84%;grid-template-columns:none;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px 6px;scroll-padding:0 20px;scrollbar-width:none}
+  .svc::-webkit-scrollbar{display:none}
+  .card{scroll-snap-align:start;min-height:300px!important;padding:64px 22px 22px}
+  .card.img::before{background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.88) 55%)}
+  .swipe{display:flex;align-items:center;gap:8px;color:var(--m);font-size:13px;margin-top:12px}
+  .swipe svg{width:16px;height:16px;color:var(--a)}
+  /* «за что хвалят»: компактно, иконка слева */
+  .why>div{display:grid;grid-template-columns:48px 1fr;column-gap:16px;padding:20px;align-items:start}
+  .why .ic{width:48px;height:48px;margin:0;grid-row:span 2}
+  .why .ic svg{width:24px;height:24px}
+  .why h3{font-size:20px;margin-bottom:4px}
+  .n-cakes .why>div{text-align:left}
+  .n-cakes .ic{margin:0}
+  .n-flowers .why>div{text-align:left}
+  .n-flowers .ic{margin:0}
+  .n-barber .hero::after{width:6px}
+  .n-tires .btn,.n-barber .btn{letter-spacing:.02em}
+  .bento{grid-auto-rows:130px;gap:8px}
+  /* шаги: номер слева */
+  .steps{gap:22px}
+  .steps>div{padding:0 0 0 76px;min-height:54px}
+  .steps>div::before{font-size:48px;top:-4px}
+  .steps h3{font-size:21px}
+  .rev{padding:26px 22px;gap:20px}
+  .score{font-size:84px}
+  .rev blockquote{font-size:17px}
+  .cta{padding:52px 20px}
+  .cta .btn{width:100%;font-size:14px}
+  .cta-phone{font-size:clamp(34px,11vw,52px)}
+  .hl{padding:28px 22px}
+  .hl .btn{width:100%}
+  .box{padding:22px}
+  .cont .ctas{display:grid;grid-template-columns:1fr 1fr}
+  .cont .ctas .btn{padding:0 12px;font-size:14px}
+  #cont .head{flex-direction:column;align-items:flex-start;gap:4px}
+  .map{min-height:280px}
+  nav .w{height:58px}
+}
+@media(min-width:900px){
+  nav ul{display:flex}
+  nav .btn{margin-left:0}
+  .hero{padding:76px 0 104px}
+  .hero .w{grid-template-columns:1.08fr .92fr;align-items:center}
+  .collage{height:560px}
+  .stats{grid-template-columns:repeat(var(--cols),1fr)}
+  .stats div{border-bottom:0}
+  .hl{grid-template-columns:1fr auto;padding:52px}
+  .svc{grid-template-columns:repeat(3,1fr)}
+  .svc-2{grid-template-columns:repeat(2,1fr)}
+  .svc-4{grid-template-columns:repeat(3,1fr)}
+  .svc-4 .card:first-child{grid-row:span 2}
+  .svc-5 .card:first-child{grid-row:span 2}
+  .svc-1{grid-template-columns:1fr}
+  .card{min-height:300px}
+  .why{grid-template-columns:repeat(3,1fr)}
+  .why-2{grid-template-columns:repeat(2,1fr)}
+  .bento{grid-template-columns:repeat(4,1fr);grid-auto-rows:210px}
+  .bento.b3{grid-template-columns:2fr 1fr}
+  .bento.b3 a:first-child{grid-column:span 1}
+  .bento.b4 a:nth-child(4){grid-column:span 2}
+  .bento.b6 a:nth-child(6){grid-column:span 2}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .steps::before{content:"";position:absolute;top:34px;left:120px;right:14%;height:1px;background:repeating-linear-gradient(90deg,var(--a) 0 8px,transparent 8px 16px)}
+  .rev{grid-template-columns:auto 1fr;padding:56px;gap:56px}
+  .cont{grid-template-columns:1fr 1.3fr}
+  .sticky{display:none}
+  footer{padding-bottom:40px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="n-boiler no-js">
+<div class="demo"><b>Демо-концепт.</b> Не офіційний сайт «Ремонт газових колонок і котлів». Видалимо на першу вимогу.</div>
+
+<nav><div class="w">
+  <a class="logo" href="#">Ремонт газових колонок і котлів<i>.</i></a>
+  <ul><li><a href="#svc">Послуги</a></li><li><a href="#why">Відгуки</a></li><li><a href="#photo">Фото</a></li><li><a href="#cont">Контакти</a></li></ul>
+  <a class="btn p" href="tel:+380965437779"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>096 543 77 79</a>
+</div></nav>
+
+
+<header class="hero has-ph" style="--hero:url('https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6PRlaeG8o53F3mInlCRAwUytcc9oTuAjBn_n0U8N5WupxiUTvHHczRExe8fiBhkIhcKu3tq6jU6WzZPuolOE4BtRBskE7t1TyqqrGREmvm1NHXsAhpW2sHiT1NP3b8jyo2rtRShQ=w900-h1100-k-no')"><div class="w">
+  <div class="rv">
+    <div class="m-chips"><span class="m-chip"><b>★ 4,8</b> · 33 відгуків</span><span class="m-chip" data-open hidden><i class="dot"></i><span></span></span></div>
+    <span class="tag">Ремонт газових колонок і котлів · Харків</span>
+    <h1 style="font-size:min(96px,107px,17.1vw)">Ремонт газових колонок і котлів</h1>
+    <p class="lead">Ремонт газових колонок і котлів з виїздом додому. Майстер приїжджає, знаходить поломку й лагодить на місці.</p>
+    <div class="ctas hero-ctas">
+      <a class="btn p" href="tel:+380965437779"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Зателефонувати</a>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=%D0%A0%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D0%B3%D0%B0%D0%B7%D0%BE%D0%B2%D0%B8%D1%85%20%D0%BA%D0%BE%D0%BB%D0%BE%D0%BD%D0%BE%D0%BA%20%D1%96%20%D0%BA%D0%BE%D1%82%D0%BB%D1%96%D0%B2%2C%20%D0%B2%D1%83%D0%BB.%20%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0%2C%205%D0%90%2C%20%D0%A5%D0%B0%D1%80%D0%BA%D1%96%D0%B2&destination_place_id=ChIJMx4UjCehJ0ERTc1xNQPJa8o" rel="noopener" target="_blank" aria-label="Маршрут"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span class="d-only">Маршрут</span></a>
+    </div>
+    <a class="hero-phone" href="tel:+380965437779">+380 96 543 77 79</a>
+    <p class="hero-addr">вул. Динамівська, 5А, Харків</p>
+  </div>
+  <div class="collage rv"><div class="ph a1"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6PRlaeG8o53F3mInlCRAwUytcc9oTuAjBn_n0U8N5WupxiUTvHHczRExe8fiBhkIhcKu3tq6jU6WzZPuolOE4BtRBskE7t1TyqqrGREmvm1NHXsAhpW2sHiT1NP3b8jyo2rtRShQ=w1000-h1100-k-no" alt="Ремонт газових колонок і котлів"></div><div class="ph a2"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5Y0vHSUUgoe1x0iuSgI3oapaZ_rAT3Q-h9erd762kMEeWMLK9ZRE9PAmE8_a8RIsWpp9pA2uQ0wepdX4hIlgpnJDHyTzZ9825oW_NSSteQnveYri3YN8w2yEVg_NJNzOI1vd6YGw=w700-h700-k-no" alt=""></div><div class="float fr"><div class="big">4,8</div><div class="stars">★★★★★</div><small>33 відгуків на Google</small></div><div class="float fo" data-open hidden><i class="dot"></i><span></span></div></div>
+</div></header>
+<div class="marq" aria-hidden="true"><div><span>Ремонт газових колонок</span><b>●</b><span>Ремонт котлів</span><b>●</b><span>Чистка колонки</span><b>●</b><span>Консультація</span><b>●</b><span>Ремонт газових колонок</span><b>●</b><span>Ремонт котлів</span><b>●</b><span>Чистка колонки</span><b>●</b><span>Консультація</span><b>●</b><span>Ремонт газових колонок</span><b>●</b><span>Ремонт котлів</span><b>●</b><span>Чистка колонки</span><b>●</b><span>Консультація</span><b>●</b><span>Ремонт газових колонок</span><b>●</b><span>Ремонт котлів</span><b>●</b><span>Чистка колонки</span><b>●</b><span>Консультація</span><b>●</b></div></div>
+<div class="w"><div class="stats rv" style="--cols:4"><div><b>4,8<i>★</i></b><span>оцінка на Google</span></div><div><b>33</b><span>відгуків клієнтів</span></div><div><b>9–20</b><span>пн–сб</span></div><div><b>10–20</b><span>нд</span></div></div></div>
+
+<section class="hlsec"><div class="w"><div class="hl rv">
+  <div><span class="tag">Без вихідних</span>
+  <h2>Колонка не працює? Майстер приїде</h2><p>За відгуками, майстер приїжджав приблизно за пів години після дзвінка. Щодня до 20:00.</p></div>
+  <a class="btn dark" href="tel:+380965437779"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Викликати майстра</a>
+</div></div></section>
+
+<section id="svc"><div class="w">
+  <div class="head rv"><div><span class="tag">Послуги</span><h2>З чим звертаються</h2></div>
+  <p>Ціну назвемо за телефоном — залежить від вашого випадку.</p></div>
+  <div class="svc svc-4">
+    <div class="card rv img">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb67CnlbeqrmcNYPYE5fV_KKpcoF3p6RySV32O-kb67DA5iq-0MMX1zGAjoatTFvvqYEVkQCSS6xwAH4uyUTFStMMuq0j4X8Cn0BRxfUX01j6F69IXG0C4iKdfoTDf_y__5fzqlD=w900-h900-k-no" alt="" loading="lazy">
+      <span class="n">01</span>
+      <h3>Ремонт газових колонок</h3><p>Майстер приїжджає додому і усуває поломку.</p>
+      
+      <a href="tel:+380965437779">Дізнатися ціну <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div><div class="card rv img">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7qaZMi4_sPWVKDtJI4uRkv6V50CDu9e_YehD7b6Dt3exkuGLhmL23DUQpj34vPedcm5D2e93zMi9pIZ5vVWojqfcCgHSsvo2RbVqnYa45IBFn3v2NpTPyIjVabh9V3ZTtHsBI=w900-h900-k-no" alt="" loading="lazy">
+      <span class="n">02</span>
+      <h3>Ремонт котлів</h3><p>Клієнти пишуть, що котел відремонтували за пів години.</p>
+      
+      <a href="tel:+380965437779">Дізнатися ціну <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div><div class="card rv img">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6J6B3oTmDzAglKElmRwvK_8k_5UK42e9JFa3-gpXGQFjQiw7cJNp6b8PvJqtJSDPxauNer6FShqwiB_2qqw9-s6a045fQwfQjb_ClDBgufjy9X7lrdvrw1-PA0KlftVwJA5Xzq=w900-h900-k-no" alt="" loading="lazy">
+      <span class="n">03</span>
+      <h3>Чистка колонки</h3><p>Почистить і скаже, що ще варто зробити.</p>
+      
+      <a href="tel:+380965437779">Дізнатися ціну <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div><div class="card rv solid">
+      
+      <span class="n">04</span>
+      <h3>Консультація</h3><p>Пояснить, як правильно користуватися колонкою.</p>
+      
+      <a href="tel:+380965437779">Дізнатися ціну <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+  <p class="swipe m-only"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 12h14M13 6l6 6-6 6"/></svg>Гортайте вбік</p>
+</div></section>
+
+<section id="why" class="alt"><div class="w">
+  <div class="head rv"><div><span class="tag">З відгуків на Google</span><h2>За що хвалять</h2></div></div>
+  <div class="why why-3">
+    <div class="rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>Швидкий приїзд</h3><p>Зателефонували, а за пів години майстер уже був на місці.</p></div><div class="rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Прибирає за собою</h3><p>Після ремонту майстер навіть пропилососив.</p></div><div class="rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></svg></span><h3>Пояснює й показує</h3><p>Розповідає, у чому проблема, і радить, як експлуатувати колонку.</p></div>
+  </div>
+</div></section>
+
+<section id="photo"><div class="w">
+  <div class="head rv"><div><span class="tag">Фото</span><h2>Наша робота</h2></div><p>Фото з картки «Ремонт газових колонок і котлів» на Google Maps.</p></div>
+  <div class="bento b6 rv">
+    <a href="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6PRlaeG8o53F3mInlCRAwUytcc9oTuAjBn_n0U8N5WupxiUTvHHczRExe8fiBhkIhcKu3tq6jU6WzZPuolOE4BtRBskE7t1TyqqrGREmvm1NHXsAhpW2sHiT1NP3b8jyo2rtRShQ=w1600-h1600-k-no" target="_blank" rel="noopener"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6PRlaeG8o53F3mInlCRAwUytcc9oTuAjBn_n0U8N5WupxiUTvHHczRExe8fiBhkIhcKu3tq6jU6WzZPuolOE4BtRBskE7t1TyqqrGREmvm1NHXsAhpW2sHiT1NP3b8jyo2rtRShQ=w1100-h1100-k-no" alt="Ремонт газових колонок і котлів: фото 1" loading="lazy"></a><a href="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5Y0vHSUUgoe1x0iuSgI3oapaZ_rAT3Q-h9erd762kMEeWMLK9ZRE9PAmE8_a8RIsWpp9pA2uQ0wepdX4hIlgpnJDHyTzZ9825oW_NSSteQnveYri3YN8w2yEVg_NJNzOI1vd6YGw=w1600-h1600-k-no" target="_blank" rel="noopener"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5Y0vHSUUgoe1x0iuSgI3oapaZ_rAT3Q-h9erd762kMEeWMLK9ZRE9PAmE8_a8RIsWpp9pA2uQ0wepdX4hIlgpnJDHyTzZ9825oW_NSSteQnveYri3YN8w2yEVg_NJNzOI1vd6YGw=w600-h600-k-no" alt="Ремонт газових колонок і котлів: фото 2" loading="lazy"></a><a href="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb67CnlbeqrmcNYPYE5fV_KKpcoF3p6RySV32O-kb67DA5iq-0MMX1zGAjoatTFvvqYEVkQCSS6xwAH4uyUTFStMMuq0j4X8Cn0BRxfUX01j6F69IXG0C4iKdfoTDf_y__5fzqlD=w1600-h1600-k-no" target="_blank" rel="noopener"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb67CnlbeqrmcNYPYE5fV_KKpcoF3p6RySV32O-kb67DA5iq-0MMX1zGAjoatTFvvqYEVkQCSS6xwAH4uyUTFStMMuq0j4X8Cn0BRxfUX01j6F69IXG0C4iKdfoTDf_y__5fzqlD=w600-h600-k-no" alt="Ремонт газових колонок і котлів: фото 3" loading="lazy"></a><a href="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7qaZMi4_sPWVKDtJI4uRkv6V50CDu9e_YehD7b6Dt3exkuGLhmL23DUQpj34vPedcm5D2e93zMi9pIZ5vVWojqfcCgHSsvo2RbVqnYa45IBFn3v2NpTPyIjVabh9V3ZTtHsBI=w1600-h1600-k-no" target="_blank" rel="noopener"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7qaZMi4_sPWVKDtJI4uRkv6V50CDu9e_YehD7b6Dt3exkuGLhmL23DUQpj34vPedcm5D2e93zMi9pIZ5vVWojqfcCgHSsvo2RbVqnYa45IBFn3v2NpTPyIjVabh9V3ZTtHsBI=w600-h600-k-no" alt="Ремонт газових колонок і котлів: фото 4" loading="lazy"></a><a href="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6J6B3oTmDzAglKElmRwvK_8k_5UK42e9JFa3-gpXGQFjQiw7cJNp6b8PvJqtJSDPxauNer6FShqwiB_2qqw9-s6a045fQwfQjb_ClDBgufjy9X7lrdvrw1-PA0KlftVwJA5Xzq=w1600-h1600-k-no" target="_blank" rel="noopener"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6J6B3oTmDzAglKElmRwvK_8k_5UK42e9JFa3-gpXGQFjQiw7cJNp6b8PvJqtJSDPxauNer6FShqwiB_2qqw9-s6a045fQwfQjb_ClDBgufjy9X7lrdvrw1-PA0KlftVwJA5Xzq=w600-h600-k-no" alt="Ремонт газових колонок і котлів: фото 5" loading="lazy"></a><a href="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6HcrnaAjxU3oNQm51gZqnvKxktqV494mv1bdhdt8c-w4YjXSgWIeYexekX2f-XwK0-VSx3YUcHn84mr-XNN8DtoAew0mhb46xgT7KejucNRPf2XjzUoVXUzEotSoHvURv0ORFvNQ=w1600-h1600-k-no" target="_blank" rel="noopener"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6HcrnaAjxU3oNQm51gZqnvKxktqV494mv1bdhdt8c-w4YjXSgWIeYexekX2f-XwK0-VSx3YUcHn84mr-XNN8DtoAew0mhb46xgT7KejucNRPf2XjzUoVXUzEotSoHvURv0ORFvNQ=w600-h600-k-no" alt="Ремонт газових колонок і котлів: фото 6" loading="lazy"></a>
+  </div>
+</div></section>
+
+<section class="steps-sec"><div class="w">
+  <div class="head rv"><div><span class="tag">Просто</span><h2>Як викликати майстра</h2></div></div>
+  <div class="steps"><div class="rv"><h3>Дзвінок</h3><p>Скажіть марку котла чи бойлера і що з ним: не запалюється, не гріє, видає помилку.</p></div><div class="rv"><h3>Домовляємось</h3><p>Про день і час, коли майстру приїхати.</p></div><div class="rv"><h3>Ремонт удома</h3><p>Майстер приїжджає до вас з інструментом.</p></div></div>
+</div></section>
+
+<section class="rev-sec"><div class="w"><div class="rev rv">
+  <div class="rev-score"><div class="score">4,8</div><div class="stars">★★★★★</div><p>33 відгуків на Google</p></div>
+  <div>
+    <blockquote>Майстер за пів години відремонтував котел, ще й прибрав за собою. Ціни адекватні, сервіс на високому рівні.</blockquote><blockquote>Зламалася колонка. За пів години майстер уже приїхав: подивився, почистив, сказав, що ще треба зробити, і колонка запрацювала.</blockquote><blockquote>Зателефонувала о десятій ранку, незабаром майстер був на місці. Ввічливо пояснив, у чому проблема, і швидко все полагодив.</blockquote><p class="note">Переказ відгуків клієнтів із Google Maps.</p>
+    <a class="more" href="https://www.google.com/maps/place/?q=place_id:ChIJMx4UjCehJ0ERTc1xNQPJa8o" target="_blank" rel="noopener">Усі відгуки на Google Maps <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</div></div></section>
+
+<section class="cta-sec"><div class="w"><div class="cta rv with-img">
+  <img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5Y0vHSUUgoe1x0iuSgI3oapaZ_rAT3Q-h9erd762kMEeWMLK9ZRE9PAmE8_a8RIsWpp9pA2uQ0wepdX4hIlgpnJDHyTzZ9825oW_NSSteQnveYri3YN8w2yEVg_NJNzOI1vd6YGw=w1600-h900-k-no" alt="" loading="lazy">
+  <h2>Зламалася колонка чи котел? Телефонуйте</h2>
+  <p>Опишіть, що сталося, і домовтеся, коли майстру приїхати.</p>
+  <a class="cta-phone" href="tel:+380965437779">096 543 77 79</a>
+  <a class="btn dark" href="tel:+380965437779"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Зателефонувати зараз</a>
+</div></div></section>
+
+<section id="cont"><div class="w">
+  <div class="head rv"><div><span class="tag">Контакти</span><h2>вул. Динамівська, 5А</h2></div><p>Харків</p></div>
+  <div class="cont">
+    <div class="box rv">
+      
+    <table class="hours" data-hours='[[&quot;09:00&quot;,&quot;20:00&quot;],[&quot;09:00&quot;,&quot;20:00&quot;],[&quot;09:00&quot;,&quot;20:00&quot;],[&quot;09:00&quot;,&quot;20:00&quot;],[&quot;09:00&quot;,&quot;20:00&quot;],[&quot;09:00&quot;,&quot;20:00&quot;],[&quot;10:00&quot;,&quot;20:00&quot;]]'>
+      <tr data-day="0"><td>Понеділок</td><td>09:00–20:00</td></tr><tr data-day="1"><td>Вівторок</td><td>09:00–20:00</td></tr><tr data-day="2"><td>Середа</td><td>09:00–20:00</td></tr><tr data-day="3"><td>Четвер</td><td>09:00–20:00</td></tr><tr data-day="4"><td>Пʼятниця</td><td>09:00–20:00</td></tr><tr data-day="5"><td>Субота</td><td>09:00–20:00</td></tr><tr data-day="6"><td>Неділя</td><td>10:00–20:00</td></tr>
+    </table>
+      <div class="ctas" style="margin-top:24px"><a class="btn p" href="tel:+380965437779"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>096 543 77 79</a><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=%D0%A0%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D0%B3%D0%B0%D0%B7%D0%BE%D0%B2%D0%B8%D1%85%20%D0%BA%D0%BE%D0%BB%D0%BE%D0%BD%D0%BE%D0%BA%20%D1%96%20%D0%BA%D0%BE%D1%82%D0%BB%D1%96%D0%B2%2C%20%D0%B2%D1%83%D0%BB.%20%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0%2C%205%D0%90%2C%20%D0%A5%D0%B0%D1%80%D0%BA%D1%96%D0%B2&destination_place_id=ChIJMx4UjCehJ0ERTc1xNQPJa8o" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Маршрут</a></div>
+      <div style="margin-top:20px"><div class="soc"><a href="https://www.google.com/maps/place/?q=place_id:ChIJMx4UjCehJ0ERTc1xNQPJa8o" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg><span>Google Maps</span></a></div></div>
+    </div>
+    <iframe class="map rv" src="https://maps.google.com/maps?q=%D0%A0%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D0%B3%D0%B0%D0%B7%D0%BE%D0%B2%D0%B8%D1%85%20%D0%BA%D0%BE%D0%BB%D0%BE%D0%BD%D0%BE%D0%BA%20%D1%96%20%D0%BA%D0%BE%D1%82%D0%BB%D1%96%D0%B2%2C%20%D0%B2%D1%83%D0%BB.%20%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0%2C%205%D0%90%2C%20%D0%A5%D0%B0%D1%80%D0%BA%D1%96%D0%B2&z=16&hl=uk&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Карта: Ремонт газових колонок і котлів"></iframe>
+  </div>
+</div></section>
+
+<footer><div class="w">Демо-концепт, створений як пропозиція. Дані та фото з відкритої картки на Google Maps. Не є офіційним сайтом «Ремонт газових колонок і котлів». Видалимо на першу вимогу.</div></footer>
+
+<div class="sticky" id="sticky">
+  <a class="btn p" href="tel:+380965437779"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Зателефонувати</a>
+  <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=%D0%A0%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D0%B3%D0%B0%D0%B7%D0%BE%D0%B2%D0%B8%D1%85%20%D0%BA%D0%BE%D0%BB%D0%BE%D0%BD%D0%BE%D0%BA%20%D1%96%20%D0%BA%D0%BE%D1%82%D0%BB%D1%96%D0%B2%2C%20%D0%B2%D1%83%D0%BB.%20%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0%2C%205%D0%90%2C%20%D0%A5%D0%B0%D1%80%D0%BA%D1%96%D0%B2&destination_place_id=ChIJMx4UjCehJ0ERTc1xNQPJa8o" target="_blank" rel="noopener" aria-label="Маршрут"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></a>
+</div>
+
+<script>
+document.body.classList.remove('no-js');
+const hc = document.querySelector('.hero-ctas'), st = document.getElementById('sticky');
+if (hc && st) new IntersectionObserver(([e]) => st.classList.toggle('show', !e.isIntersecting && e.boundingClientRect.top < 0)).observe(hc);
+const io = new IntersectionObserver(e => e.forEach(x => { if (x.isIntersecting) { x.target.classList.add('on'); io.unobserve(x.target); } }), { threshold: .08 });
+document.querySelectorAll('.rv').forEach((el, i) => { el.style.transitionDelay = (i % 3) * 90 + 'ms'; io.observe(el); });
+document.querySelectorAll('img').forEach(i => i.addEventListener('error', () => {
+  const a = i.closest('.bento a'); if (a) return a.remove();
+  const c = i.closest('.card'); if (c) { c.classList.remove('img'); i.remove(); return; }
+  i.remove();
+}));
+(() => {
+  const t = document.querySelector('table.hours');
+  if (!t) return;
+  const H = JSON.parse(t.dataset.hours);
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Kyiv', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date()).map(x => [x.type, x.value]));
+  const day = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(p.weekday);
+  const now = +p.hour * 60 + +p.minute;
+  const m = s => { const [h, mm] = s.split(':'); return +h * 60 + +mm; };
+  t.querySelector('tr[data-day="' + day + '"]')?.classList.add('today');
+  const today = H[day];
+  let txt, open = false;
+  if (today && now >= m(today[0]) && now < m(today[1])) { open = true; txt = today[0] === '00:00' && today[1] === '24:00' ? 'Відчинено цілодобово' : 'Відчинено до ' + today[1]; }
+  else {
+    let next = '';
+    for (let i = 0; i < 7; i++) {
+      const d = (day + i) % 7, h = H[d];
+      if (!h) continue;
+      if (i === 0 && now < m(h[0])) { next = 'сьогодні о ' + h[0]; break; }
+      if (i > 0) { next = (i === 1 ? 'завтра' : ['у пн','у вт','у ср','у чт','у пт','у сб','у нд'][d]) + ' о ' + h[0]; break; }
+    }
+    txt = 'Зачинено' + (next ? ' · відчинимо ' + next : '');
+  }
+  document.querySelectorAll('[data-open]').forEach(b => { b.querySelector('span').textContent = txt; if (!open) b.classList.add('closed'); b.hidden = false; });
+})();
+</script>
+</body>
+</html>
